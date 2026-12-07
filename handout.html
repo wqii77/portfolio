@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gamified Grammar Handout Generator · Wen-Qi (Ian) Zheng</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&family=Press+Start+2P&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{--bg:#F3E8FF;--purple:#7B61FF;--yellow:#FFD23F;--lilac:#D9CDEA;--green:#6BCB77;--ink:#111}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Space Grotesk','PingFang TC','Noto Sans TC',sans-serif}
+a{color:var(--purple)}
+.wrap{max-width:1120px;margin:0 auto;padding:36px 16px 64px;display:flex;flex-direction:column;gap:32px}
+.pix{font-family:'VT323',monospace}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:22px}
+.exp{display:flex;align-items:center;gap:10px}
+.bar{width:220px;height:18px;border:3px solid var(--ink);background:var(--yellow)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:24px;align-items:end}
+.lv{font-family:'Press Start 2P',monospace;font-size:14px;color:var(--purple)}
+h1{margin:12px 0 0;font-size:56px;line-height:1.05}
+.hero img{width:230px;height:auto}
+.win{border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);background:#fff}
+.win-bar{background:var(--purple);color:#fff;border-bottom:3px solid var(--ink);padding:4px 12px;font-size:21px;display:flex;justify-content:space-between;gap:12px}
+.win-bar span:first-child{min-width:0;overflow-wrap:anywhere}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.map{display:grid;grid-template-columns:150px 28px repeat(4,minmax(150px,1fr) 28px) 150px;align-items:stretch;padding:28px 24px;min-width:1040px}
+.arr{display:grid;place-items:center;font-size:22px;font-weight:700}
+.node{border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);background:#fff;text-align:center}
+.node .h{background:var(--yellow);border-bottom:3px solid var(--ink);font-size:18px;padding:2px}
+.node .h.boss{background:var(--purple);color:#fff}
+.node .b{padding:12px 8px}
+.node b{display:block;font-size:15px;margin-top:2px}
+.node p{margin:4px 0 0;font-size:12px;line-height:1.4}
+.who{display:inline-block;margin-top:8px;font-size:17px;border:2px solid var(--ink);padding:0 8px;background:var(--lilac)}
+.who.me{background:var(--green)}
+.end{border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.end p{margin:2px 0 0;font-size:12px;line-height:1.4}
+.legend{display:flex;justify-content:center;flex-wrap:wrap;gap:24px;font-size:14px;border-top:3px dashed var(--lilac);padding:16px 24px 20px}
+.legend span{display:flex;align-items:center;gap:8px}
+.gallery{padding:24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.gallery img{width:100%;height:auto;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+footer{text-align:center;font-size:14px}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.hero img{width:160px}h1{font-size:38px}.gallery{grid-template-columns:1fr;max-width:420px;margin:0 auto}.legend{flex-direction:column;align-items:flex-start;gap:10px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<div class="top pix"><span>PROJECT_02 / WEN-QI (IAN) ZHENG</span><span class="exp">EXP <span class="bar"></span> CLEAR</span></div>
+
+<div class="hero">
+<div><div class="lv">LV.02</div><h1>Gamified Grammar<br>Handout Generator</h1></div>
+<img src="img/teacher.png" alt="My illustrated teacher avatar holding a pointer" width="320" height="430">
+</div>
+
+<section class="win">
+<div class="win-bar pix"><span>level_map.exe</span><span>_ □ x</span></div>
+<div class="scroll"><div class="map">
+<div class="end" style="background:var(--bg)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5z"/><path d="M8 11c2-2 3 2 5 0s3 2 4 0M8 15c2-2 3 2 5 0"/></svg><div class="pix" style="font-size:19px;margin-top:4px">INPUT</div><p>Handwritten notes + textbook</p></div>
+<div class="arr">▶</div>
+<div class="node"><div class="h pix">STAGE 1</div><div class="b"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7V4h3M18 4h3v3M21 17v3h-3M6 20H3v-3M7 12h10"/></svg><b>Scan ×2</b><p>Transcribes both sources twice and compares</p><span class="who pix">AI</span></div></div>
+<div class="arr">▶</div>
+<div class="node"><div class="h pix">STAGE 2</div><div class="b"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M15 15l5 5M8 10h4M10 8v4"/></svg><b>Find gaps</b><p>AI flags conflicts and missing concepts; I keep or drop each</p><span class="who pix">AI</span> <span class="who me pix">ME</span></div></div>
+<div class="arr">▶</div>
+<div class="node"><div class="h pix">STAGE 3</div><div class="b"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18"/><path d="M8 7h8M8 11h8M8 15h5"/></svg><b>Lay out</b><p>Turns approved notes into A4 game-style pages</p><span class="who pix">AI</span></div></div>
+<div class="arr">▶</div>
+<div class="node"><div class="h boss pix">BOSS</div><div class="b"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><b>Style review</b><p>Checks colors, fonts and layout against the style spec</p><span class="who pix">SUB-AGENT</span></div></div>
+<div class="arr">▶</div>
+<div class="end" style="background:var(--yellow)"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2l2.6 6.3 6.4.5-4.9 4.2 1.5 6.5L12 16l-5.6 3.5 1.5-6.5L3 8.8l6.4-.5z"/></svg><div class="pix" style="font-size:19px">ITEM GET!</div><p>A finished PDF handout, ready for class</p></div>
+</div></div>
+<div class="legend">
+<span><span class="who pix" style="margin:0">AI</span>does the work</span>
+<span><span class="who me pix" style="margin:0">ME</span>decides</span>
+<span><i style="width:18px;height:18px;background:var(--purple);border:2px solid var(--ink);display:block"></i>I approve every stage before the next</span>
+</div>
+</section>
+
+<section class="win">
+<div class="win-bar pix"><span>sample_handout_present_perfect.pdf · pages 1–3</span><span>_ □ x</span></div>
+<div class="gallery">
+<img src="img/handout-p1.jpg" alt="Handout page 1: cover" width="720" height="1018">
+<img src="img/handout-p2.jpg" alt="Handout page 2" width="720" height="1018" loading="lazy">
+<img src="img/handout-p3.jpg" alt="Handout page 3: comparison page" width="720" height="1018" loading="lazy">
+</div>
+</section>
+
+<footer>Wen-Qi (Ian) Zheng · <a href="mailto:wqiizheng@gmail.com">wqiizheng@gmail.com</a> · <a href="scheduling.html">← See project 01</a></footer>
+</main>
+</body>
+</html>
